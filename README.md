@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/omkardubole/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/omkardubole/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/omkardubole/DSA/tree/master/1539-kth-missing-positive-number) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/omkardubole/DSA/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/omkardubole/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1854-maximum-population-year](https://github.com/omkardubole/DSA/tree/master/1854-maximum-population-year) |
 | [1920-build-array-from-permutation](https://github.com/omkardubole/DSA/tree/master/1920-build-array-from-permutation) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/omkardubole/DSA/tree/master/0472-concatenated-words) |
 | [1094-car-pooling](https://github.com/omkardubole/DSA/tree/master/1094-car-pooling) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/omkardubole/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/omkardubole/DSA/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1657-determine-if-two-strings-are-close](https://github.com/omkardubole/DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [1943-describe-the-painting](https://github.com/omkardubole/DSA/tree/master/1943-describe-the-painting) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/omkardubole/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1094-car-pooling](https://github.com/omkardubole/DSA/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/omkardubole/DSA/tree/master/1109-corporate-flight-bookings) |
 | [1480-running-sum-of-1d-array](https://github.com/omkardubole/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/omkardubole/DSA/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1854-maximum-population-year](https://github.com/omkardubole/DSA/tree/master/1854-maximum-population-year) |
 | [1943-describe-the-painting](https://github.com/omkardubole/DSA/tree/master/1943-describe-the-painting) |
 | [2439-minimize-maximum-of-array](https://github.com/omkardubole/DSA/tree/master/2439-minimize-maximum-of-array) |
@@ -386,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/omkardubole/DSA/tree/master/0410-split-array-largest-sum) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/omkardubole/DSA/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1903-largest-odd-number-in-string](https://github.com/omkardubole/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [2439-minimize-maximum-of-array](https://github.com/omkardubole/DSA/tree/master/2439-minimize-maximum-of-array) |
 ## Queue
