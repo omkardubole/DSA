@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/omkardubole/DSA/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/omkardubole/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/omkardubole/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0338-counting-bits](https://github.com/omkardubole/DSA/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/omkardubole/DSA/tree/master/0410-split-array-largest-sum) |
 | [0472-concatenated-words](https://github.com/omkardubole/DSA/tree/master/0472-concatenated-words) |
 | [0509-fibonacci-number](https://github.com/omkardubole/DSA/tree/master/0509-fibonacci-number) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/omkardubole/DSA/tree/master/0078-subsets) |
 | [0287-find-the-duplicate-number](https://github.com/omkardubole/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/omkardubole/DSA/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/omkardubole/DSA/tree/master/0389-find-the-difference) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/omkardubole/DSA/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 ## Counting Sort
