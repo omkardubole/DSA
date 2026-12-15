@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/omkardubole/DSA/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/omkardubole/DSA/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
 | [2965-find-missing-and-repeated-values](https://github.com/omkardubole/DSA/tree/master/2965-find-missing-and-repeated-values) |
+| [3360-stone-removal-game](https://github.com/omkardubole/DSA/tree/master/3360-stone-removal-game) |
 | [3870-count-commas-in-range](https://github.com/omkardubole/DSA/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/omkardubole/DSA/tree/master/3871-count-commas-in-range-ii) |
 ## Two Pointers
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/omkardubole/DSA/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/omkardubole/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/omkardubole/DSA/tree/master/2181-merge-nodes-in-between-zeros) |
+| [3360-stone-removal-game](https://github.com/omkardubole/DSA/tree/master/3360-stone-removal-game) |
 ## Matrix
 |  |
 | ------- |
