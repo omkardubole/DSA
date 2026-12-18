@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/omkardubole/DSA/tree/master/0263-ugly-number) |
 | [0445-add-two-numbers-ii](https://github.com/omkardubole/DSA/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/omkardubole/DSA/tree/master/0509-fibonacci-number) |
+| [0679-24-game](https://github.com/omkardubole/DSA/tree/master/0679-24-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/omkardubole/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/omkardubole/DSA/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1759-count-number-of-homogenous-substrings](https://github.com/omkardubole/DSA/tree/master/1759-count-number-of-homogenous-substrings) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/omkardubole/DSA/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/omkardubole/DSA/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/omkardubole/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0679-24-game](https://github.com/omkardubole/DSA/tree/master/0679-24-game) |
 | [0704-binary-search](https://github.com/omkardubole/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/omkardubole/DSA/tree/master/0724-find-pivot-index) |
 | [0731-my-calendar-ii](https://github.com/omkardubole/DSA/tree/master/0731-my-calendar-ii) |
@@ -372,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/omkardubole/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/omkardubole/DSA/tree/master/0078-subsets) |
 | [0093-restore-ip-addresses](https://github.com/omkardubole/DSA/tree/master/0093-restore-ip-addresses) |
+| [0679-24-game](https://github.com/omkardubole/DSA/tree/master/0679-24-game) |
 ## Bit Manipulation
 |  |
 | ------- |
