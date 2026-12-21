@@ -275,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/omkardubole/DSA/tree/master/0053-maximum-subarray) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/omkardubole/DSA/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/omkardubole/DSA/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/omkardubole/DSA/tree/master/0191-number-of-1-bits) |
 | [0493-reverse-pairs](https://github.com/omkardubole/DSA/tree/master/0493-reverse-pairs) |
 ## Counting
 |  |
@@ -383,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/omkardubole/DSA/tree/master/0078-subsets) |
+| [0191-number-of-1-bits](https://github.com/omkardubole/DSA/tree/master/0191-number-of-1-bits) |
 | [0287-find-the-duplicate-number](https://github.com/omkardubole/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/omkardubole/DSA/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/omkardubole/DSA/tree/master/0389-find-the-difference) |
