@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/omkardubole/DSA/tree/master/3360-stone-removal-game) |
 | [3870-count-commas-in-range](https://github.com/omkardubole/DSA/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/omkardubole/DSA/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/omkardubole/DSA/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/omkardubole/DSA/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
 | [2785-sort-vowels-in-a-string](https://github.com/omkardubole/DSA/tree/master/2785-sort-vowels-in-a-string) |
 | [3330-find-the-original-typed-string-i](https://github.com/omkardubole/DSA/tree/master/3330-find-the-original-typed-string-i) |
+| [3894-traffic-signal-color](https://github.com/omkardubole/DSA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -307,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/omkardubole/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/omkardubole/DSA/tree/master/2181-merge-nodes-in-between-zeros) |
 | [3360-stone-removal-game](https://github.com/omkardubole/DSA/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/omkardubole/DSA/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
