@@ -221,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2965-find-missing-and-repeated-values](https://github.com/omkardubole/DSA/tree/master/2965-find-missing-and-repeated-values) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/omkardubole/DSA/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/omkardubole/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/omkardubole/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/omkardubole/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1943-describe-the-painting](https://github.com/omkardubole/DSA/tree/master/1943-describe-the-painting) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/omkardubole/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2785-sort-vowels-in-a-string](https://github.com/omkardubole/DSA/tree/master/2785-sort-vowels-in-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/omkardubole/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1943-describe-the-painting](https://github.com/omkardubole/DSA/tree/master/1943-describe-the-painting) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/omkardubole/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/omkardubole/DSA/tree/master/2965-find-missing-and-repeated-values) |
+| [3842-toggle-light-bulbs](https://github.com/omkardubole/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -317,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/omkardubole/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/omkardubole/DSA/tree/master/2181-merge-nodes-in-between-zeros) |
 | [3360-stone-removal-game](https://github.com/omkardubole/DSA/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/omkardubole/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/omkardubole/DSA/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
