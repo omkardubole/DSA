@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/omkardubole/DSA/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/omkardubole/DSA/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/omkardubole/DSA/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/omkardubole/DSA/tree/master/0319-bulb-switcher) |
 | [0445-add-two-numbers-ii](https://github.com/omkardubole/DSA/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/omkardubole/DSA/tree/master/0509-fibonacci-number) |
 | [0679-24-game](https://github.com/omkardubole/DSA/tree/master/0679-24-game) |
@@ -560,4 +561,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0731-my-calendar-ii](https://github.com/omkardubole/DSA/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/omkardubole/DSA/tree/master/0732-my-calendar-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/omkardubole/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
